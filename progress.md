@@ -1,5 +1,8 @@
 # progress.md
 
+## 2026-12-14 -- history rewritten
+- History was rewritten to remove a personal email address from old commits; the current files did not change. Clones made before 2026-12-14 should be reset to the new `master` (`git fetch && git reset --keep origin/master`), not merged.
+
 ## 2026-10-17 — Review fixes + patent audit
 - `94117c3` Three Codex-review fixes verified against career-reference dossiers: SEO tile credits +12% to Profile-to-Posts crosslinking (EBR mentioned separately, no measured lift); anti-scraping tile now "~23M / High-Risk Profiles Measured" with 900M+ as context; bakeoff copy says calibration labeling in progress (no validated rankings). Redeployed index.html + projects/claude-bakeoff.html, verified live.
 - Patent audit (no site change yet): 4 granted US patents, 26 EU designs, pending US/PCT/CN; site patent section pending Nick's decision.

@@ -1,5 +1,8 @@
 # context.md
 
+## 2026-12-14 -- history rewritten
+- History was rewritten to remove a personal email address from old commits; the current files did not change. Clones made before 2026-12-14 should be reset to the new `master` (`git fetch && git reset --keep origin/master`), not merged.
+
 ## Last Updated
 2026-10-17 — Claims reconciled against `privateContext/career-reference/01-master-fact-sheet.md` (00b7cd4) plus three review fixes (94117c3: +12% credited to Profile-to-Posts, anti-scraping tile scoped to ~23M high-risk profiles, bakeoff calibration described as in-progress). Deployed and verified. **Patent section is now stale:** a 2026-10-17 audit found 4 granted US patents (12,632,669 B2 + design D1,140,936 / D1,151,643 / D1,151,644) and 26 EU designs; the site still says "1 granted, 1 pending". Updating it awaits Nick's OK. Full closeout: `privateContext/deliverables/closeouts/2026-10-17-portfolio-claims-reconcile-and-patent-audit.md`.
 
